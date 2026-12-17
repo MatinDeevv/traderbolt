@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  ![Public](https://img.shields.io/badge/Public-1A7A3E?style=for-the-badge) ![Size](https://img.shields.io/badge/Size-29KB-4A90E2?style=for-the-badge) ![MatinDeevv](https://img.shields.io/badge/Owner-MatinDeevv-6366f1?style=for-the-badge)
+  <img src="https://img.shields.io/badge/Public-1A7A3E?style=for-the-badge" alt="Visibility"> <img src="https://img.shields.io/badge/29%20KB-4A90E2?style=for-the-badge" alt="Size"> <img src="https://img.shields.io/badge/MatinDeevv-6366f1?style=for-the-badge" alt="Owner">
 </p>
 
 <p align="center">
@@ -13,12 +13,12 @@
 </p>
 
 <p align="center">
-![neural-trading](https://img.shields.io/badge/neural-trading-2E86AB?style=flat-square) ![risk-management](https://img.shields.io/badge/risk-management-2E86AB?style=flat-square) ![broker-adapters](https://img.shields.io/badge/broker-adapters-2E86AB?style=flat-square) ![python](https://img.shields.io/badge/python-2E86AB?style=flat-square) ![javascript](https://img.shields.io/badge/javascript-2E86AB?style=flat-square)
+<img src="https://img.shields.io/badge/neural-trading-2E86AB?style=flat-square" alt="neural-trading"> <img src="https://img.shields.io/badge/risk-management-2E86AB?style=flat-square" alt="risk-management"> <img src="https://img.shields.io/badge/broker-adapters-2E86AB?style=flat-square" alt="broker-adapters"> <img src="https://img.shields.io/badge/python-2E86AB?style=flat-square" alt="python"> <img src="https://img.shields.io/badge/javascript-2E86AB?style=flat-square" alt="javascript">
 </p>
 
 <p align="center">
-![Python](https://img.shields.io/badge/Python-2E86AB?style=for-the-badge) ![JavaScript](https://img.shields.io/badge/JavaScript-2E86AB?style=for-the-badge)
-![Python](https://img.shields.io/badge/Python-2E86AB?style=for-the-badge) ![JavaScript](https://img.shields.io/badge/JavaScript-2E86AB?style=for-the-badge)
+<img src="https://img.shields.io/badge/Python-2E86AB?style=for-the-badge" alt="Python"> <img src="https://img.shields.io/badge/JavaScript-2E86AB?style=for-the-badge" alt="JavaScript">
+<img src="https://img.shields.io/badge/Python-2E86AB?style=for-the-badge" alt="Python"> <img src="https://img.shields.io/badge/JavaScript-2E86AB?style=for-the-badge" alt="JavaScript">
 </p>
 
 ---
@@ -48,25 +48,29 @@ A real neural trading engine with risk management and broker adapters.
 
 ## ✨ Features
 
-### ✅ Neural engine
-ML-based trading
 
-### ✅ Risk management
-Position & portfolio risk
+<div class="feature-card">
+  <strong>✅ Neural engine</strong><br>
+  ML-based trading
+</div>
 
-### ✅ Broker adapters
-Multi-broker support
+<div class="feature-card">
+  <strong>✅ Risk management</strong><br>
+  Position & portfolio risk
+</div>
 
-### ✅ Dashboard
-JSX-based UI
+<div class="feature-card">
+  <strong>✅ Broker adapters</strong><br>
+  Multi-broker support
+</div>
 
 ---
 
 ## 🛠️ Tech Stack
 
-![Python](https://img.shields.io/badge/Python-2E86AB?style=for-the-badge) ![JavaScript](https://img.shields.io/badge/JavaScript-2E86AB?style=for-the-badge)
+<img src="https://img.shields.io/badge/Python-2E86AB?style=for-the-badge" alt="Python"> <img src="https://img.shields.io/badge/JavaScript-2E86AB?style=for-the-badge" alt="JavaScript">
 
-![Python](https://img.shields.io/badge/Python-2E86AB?style=for-the-badge) ![JavaScript](https://img.shields.io/badge/JavaScript-2E86AB?style=for-the-badge)
+<img src="https://img.shields.io/badge/Python-2E86AB?style=for-the-badge" alt="Python"> <img src="https://img.shields.io/badge/JavaScript-2E86AB?style=for-the-badge" alt="JavaScript">
 
 ---
 
@@ -167,5 +171,5 @@ All Rights Reserved. Internal use only.
 
 <p align="center">
   <b>Built with ⚡ for the MatinDeevv portfolio</b><br>
-  <a href="https://github.com/MatinDeevv">🔗 View all repositories</a> • <a href="https://github.com/MatinDeevv?tab=repositories&q=&type=private&sort=updated">📊 Portfolio Overview</a>
+  <a href="https://github.com/MatinDeevv">🔗 View all repositories</a>
 </p>
